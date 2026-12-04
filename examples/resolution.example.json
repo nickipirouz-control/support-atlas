@@ -1,0 +1,13 @@
+{
+  "id": "LESSON-104",
+  "ticketId": "TKT-1004",
+  "title": "Erstellte Rechnungen im Umsatzreport: created und posted",
+  "body": "# Erstellte Rechnungen im Umsatzreport\n\nEine erstellte Rechnung mit Status created ist noch keine gebuchte Rechnung. Die Umsatzberechnung berücksichtigt ausschließlich posted Rechnungen, deren Buchungsmonat und Währung zur Auswahl passen.\n\nAntwortentwurf: Bitte prüfen Sie, ob Ihre Rechnung bereits gebucht wurde und der Buchungsmonat zum ausgewählten Zeitraum passt. Eine lediglich erstellte Rechnung ist noch nicht enthalten.\n\nInterne Belege: [[COMP-REVENUE]] · [[TKT-1004]]",
+  "verification": "Fiktives Reproduktionsbeispiel: Bei gleichem Betrag, Buchungsmonat und gleicher Währung liefert created null Cent und posted den Rechnungsbetrag. Der Test tests/atlas.test.mjs prüft dies mit sumRevenue.",
+  "evidence": [
+    {
+      "file": "software/reportdesk/src/revenue.mjs",
+      "quote": "invoice.status === 'posted'"
+    }
+  ]
+}
