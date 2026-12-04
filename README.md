@@ -155,10 +155,7 @@ Review-Markierung der Demo ersetzen keine technische Berechtigungsprüfung.
 
 ## Projektbeiträge
 
-Dies ist ein gemeinsames Portfolio-Grundgerüst für Luca und Nicki. Die erste technische Umsetzung,
-Beispieldaten und Dokumentation wurden mit KI-Unterstützung erstellt. Eigene fachliche Anpassungen,
-Tests und Beiträge können die beiden im weiteren Verlauf konkret dokumentieren. Eine persönliche
-Autorenschaft einzelner Teile wird hier nicht vorweggenommen.
+Portfolio-Projekt von Nicki, mit KI-Unterstützung umgesetzt. Produktwelt und Falldaten sind vollständig fiktiv.
 
 ## Aufbau
 
