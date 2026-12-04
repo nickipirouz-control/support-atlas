@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="3100" height="1900" viewBox="0 0 3100 1900" role="img" aria-labelledby="map-title map-description">
+<title id="map-title">ReportDesk – verknüpftes Produktwissen und Support</title>
+<desc id="map-description">Ein Produktkern mit siebzehn Wissens- und Codeknoten im Kreis. Produktwissen ist mit dem KI Optimizer und den Antwortregeln verbunden. Ein Supportzweig führt zu Lösungswissen, sechs Fällen und Wissenspflege. Alle Linien entsprechen vorhandenen Notizlinks.</desc>
+<rect width="3100" height="1900" fill="#191d23"/>
+<g font-family="Segoe UI,Arial,sans-serif">
+<text x="100" y="78" font-size="16" letter-spacing="3" fill="#8293a5">SUPPORT ATLAS / FIKTIVE DEMO</text>
+<text x="100" y="135" font-size="36" font-weight="600" fill="#edf2f7">Produktwissen verstehen. Supportwissen weiterentwickeln.</text>
+<line x1="650" y1="700" x2="1131.656818845112" y2="790.0372637301194" stroke="#b69ad4" stroke-opacity=".25" stroke-width="1.2"/>
+<line x1="650" y1="700" x2="1066.606396507511" y2="957.9517598099044" stroke="#b69ad4" stroke-opacity=".25" stroke-width="1.2"/>
+<line x1="650" y1="700" x2="945.2909718258356" y2="1091.0284413673173" stroke="#b69ad4" stroke-opacity=".25" stroke-width="1.2"/>
+<line x1="650" y1="700" x2="784.0948651353207" y2="1171.2945651546813" stroke="#86b8d5" stroke-opacity=".25" stroke-width="1.2"/>
+<line x1="650" y1="700" x2="604.7885038629821" y2="1187.909746384567" stroke="#86b8d5" stroke-opacity=".25" stroke-width="1.2"/>
+<line x1="650" y1="700" x2="431.5882056694963" y2="1138.6300127639806" stroke="#86b8d5" stroke-opacity=".25" stroke-width="1.2"/>
+<line x1="650" y1="700" x2="287.8856305618771" y2="1030.1108653868132" stroke="#86b8d5" stroke-opacity=".25" stroke-width="1.2"/>
+<line x1="650" y1="700" x2="193.0886075918657" y2="877.0084164317051" stroke="#86b8d5" stroke-opacity=".25" stroke-width="1.2"/>
+<line x1="650" y1="700" x2="160" y2="700.0000000000001" stroke="#86b8d5" stroke-opacity=".25" stroke-width="1.2"/>
+<line x1="650" y1="700" x2="193.08860759186558" y2="522.9915835682951" stroke="#86b8d5" stroke-opacity=".25" stroke-width="1.2"/>
+<line x1="650" y1="700" x2="287.88563056187706" y2="369.88913461318697" stroke="#86b8d5" stroke-opacity=".25" stroke-width="1.2"/>
+<line x1="650" y1="700" x2="431.58820566949595" y2="261.3699872360196" stroke="#86b8d5" stroke-opacity=".25" stroke-width="1.2"/>
+<line x1="650" y1="700" x2="604.7885038629821" y2="212.09025361543308" stroke="#86b8d5" stroke-opacity=".25" stroke-width="1.2"/>
+<line x1="650" y1="700" x2="784.094865135321" y2="228.7054348453188" stroke="#86b8d5" stroke-opacity=".25" stroke-width="1.2"/>
+<line x1="650" y1="700" x2="945.2909718258355" y2="308.97155863268256" stroke="#86b8d5" stroke-opacity=".25" stroke-width="1.2"/>
+<line x1="650" y1="700" x2="1066.606396507511" y2="442.0482401900955" stroke="#b69ad4" stroke-opacity=".25" stroke-width="1.2"/>
+<line x1="650" y1="700" x2="1131.656818845112" y2="609.9627362698807" stroke="#86b8d5" stroke-opacity=".25" stroke-width="1.2"/>
+<line x1="1131.656818845112" y1="609.9627362698807" x2="1420" y2="190" stroke="#75c7cf" stroke-opacity=".38" stroke-width="1.2"/>
+<line x1="1420" y1="190" x2="2000" y2="110" stroke="#75c7cf" stroke-opacity=".38" stroke-width="1.2"/>
+<line x1="650" y1="700" x2="1320" y2="700" stroke="#e0b178" stroke-opacity=".25" stroke-width="2.5"/>
+<line x1="1320" y1="700" x2="1720" y2="285" stroke="#e0b178" stroke-opacity=".38" stroke-width="1.2"/>
+<line x1="1320" y1="700" x2="1720" y2="1150" stroke="#e0b178" stroke-opacity=".38" stroke-width="1.2"/>
+<line x1="1320" y1="700" x2="1720" y2="1600" stroke="#e0b178" stroke-opacity=".38" stroke-width="1.2"/>
+<line x1="1720" y1="285" x2="2100" y2="190" stroke="#84c8b3" stroke-opacity=".38" stroke-width="1.2"/>
+<line x1="1720" y1="285" x2="2100" y2="285" stroke="#84c8b3" stroke-opacity=".38" stroke-width="1.2"/>
+<line x1="1720" y1="285" x2="2100" y2="380" stroke="#84c8b3" stroke-opacity=".38" stroke-width="1.2"/>
+<line x1="1720" y1="285" x2="2150" y2="660" stroke="#84c8b3" stroke-opacity=".38" stroke-width="1.2"/>
+<line x1="2150" y1="660" x2="2700" y2="200" stroke="#84c8b3" stroke-opacity=".38" stroke-width="1.2"/>
+<line x1="2150" y1="660" x2="2700" y2="310" stroke="#84c8b3" stroke-opacity=".38" stroke-width="1.2"/>
+<line x1="2150" y1="660" x2="2700" y2="420" stroke="#84c8b3" stroke-opacity=".38" stroke-width="1.2"/>
+<line x1="2150" y1="660" x2="2700" y2="530" stroke="#84c8b3" stroke-opacity=".38" stroke-width="1.2"/>
+<line x1="2150" y1="660" x2="2700" y2="640" stroke="#84c8b3" stroke-opacity=".38" stroke-width="1.2"/>
+<line x1="2150" y1="660" x2="2700" y2="750" stroke="#84c8b3" stroke-opacity=".38" stroke-width="1.2"/>
+<line x1="2150" y1="660" x2="2700" y2="860" stroke="#84c8b3" stroke-opacity=".38" stroke-width="1.2"/>
+<line x1="2150" y1="660" x2="2700" y2="970" stroke="#84c8b3" stroke-opacity=".38" stroke-width="1.2"/>
+<line x1="1720" y1="1150" x2="2100" y2="945" stroke="#d59cb2" stroke-opacity=".38" stroke-width="1.2"/>
+<line x1="1720" y1="1150" x2="2100" y2="1027" stroke="#d59cb2" stroke-opacity=".38" stroke-width="1.2"/>
+<line x1="1720" y1="1150" x2="2100" y2="1109" stroke="#d59cb2" stroke-opacity=".38" stroke-width="1.2"/>
+<line x1="1720" y1="1150" x2="2100" y2="1191" stroke="#d59cb2" stroke-opacity=".38" stroke-width="1.2"/>
+<line x1="1720" y1="1150" x2="2100" y2="1273" stroke="#d59cb2" stroke-opacity=".38" stroke-width="1.2"/>
+<line x1="1720" y1="1150" x2="2100" y2="1355" stroke="#d59cb2" stroke-opacity=".38" stroke-width="1.2"/>
+<line x1="1720" y1="1600" x2="2100" y2="1600" stroke="#e0b178" stroke-opacity=".38" stroke-width="1.2"/>
+<g data-note-id="HUB-PRODUCT"><title>ReportDesk</title><circle cx="650" cy="700" r="25" fill="#84c8b3"/><text x="650" y="754" font-size="27" font-weight="600" text-anchor="middle" fill="#f0f3f5"><tspan x="650" dy="0">ReportDesk</tspan></text></g>
+<g data-note-id="COMP-ACCESS"><title>Berechtigungen</title><circle cx="1131.656818845112" cy="790.0372637301194" r="8" fill="#b69ad4"/><text x="1131.656818845112" y="827.0372637301194" font-size="17" font-weight="400" text-anchor="middle" fill="#b9c3cf"><tspan x="1131.656818845112" dy="0">Berechtigungen</tspan></text></g>
+<g data-note-id="COMP-CSV"><title>CSV-Export</title><circle cx="1066.606396507511" cy="957.9517598099044" r="8" fill="#b69ad4"/><text x="1066.606396507511" y="994.9517598099044" font-size="17" font-weight="400" text-anchor="middle" fill="#b9c3cf"><tspan x="1066.606396507511" dy="0">CSV-Export</tspan></text></g>
+<g data-note-id="COMP-REVENUE"><title>Umsatzberechnung</title><circle cx="945.2909718258356" cy="1091.0284413673173" r="8" fill="#b69ad4"/><text x="945.2909718258356" y="1128.0284413673173" font-size="17" font-weight="400" text-anchor="middle" fill="#b9c3cf"><tspan x="945.2909718258356" dy="0">Umsatzberechnung</tspan></text></g>
+<g data-note-id="DOC-ACCESS-CHECK"><title>Exportprüfung</title><circle cx="784.0948651353207" cy="1171.2945651546813" r="8" fill="#86b8d5"/><text x="784.0948651353207" y="1208.2945651546813" font-size="17" font-weight="400" text-anchor="middle" fill="#b9c3cf"><tspan x="784.0948651353207" dy="0">Exportprüfung</tspan></text></g>
+<g data-note-id="DOC-AMOUNTS"><title>Beträge in Cent</title><circle cx="604.7885038629821" cy="1187.909746384567" r="8" fill="#86b8d5"/><text x="604.7885038629821" y="1224.909746384567" font-size="17" font-weight="400" text-anchor="middle" fill="#b9c3cf"><tspan x="604.7885038629821" dy="0">Beträge in Cent</tspan></text></g>
+<g data-note-id="DOC-CSV"><title>CSV-Format</title><circle cx="431.5882056694963" cy="1138.6300127639806" r="8" fill="#86b8d5"/><text x="431.5882056694963" y="1175.6300127639806" font-size="17" font-weight="400" text-anchor="middle" fill="#b9c3cf"><tspan x="431.5882056694963" dy="0">CSV-Format</tspan></text></g>
+<g data-note-id="DOC-CURRENCY"><title>Währungen</title><circle cx="287.8856305618771" cy="1030.1108653868132" r="8" fill="#86b8d5"/><text x="287.8856305618771" y="1067.1108653868132" font-size="17" font-weight="400" text-anchor="middle" fill="#b9c3cf"><tspan x="287.8856305618771" dy="0">Währungen</tspan></text></g>
+<g data-note-id="DOC-EMPTY"><title>Leere Ergebnismengen</title><circle cx="193.0886075918657" cy="877.0084164317051" r="8" fill="#86b8d5"/><text x="193.0886075918657" y="914.0084164317051" font-size="17" font-weight="400" text-anchor="middle" fill="#b9c3cf"><tspan x="193.0886075918657" dy="0">Leere Ergebnismengen</tspan></text></g>
+<g data-note-id="DOC-ENCODING"><title>Umlaute und Codierung</title><circle cx="160" cy="700.0000000000001" r="8" fill="#86b8d5"/><text x="160" y="737.0000000000001" font-size="17" font-weight="400" text-anchor="middle" fill="#b9c3cf"><tspan x="160" dy="0">Umlaute und Codierung</tspan></text></g>
+<g data-note-id="DOC-PERIODS"><title>Buchungsmonate</title><circle cx="193.08860759186558" cy="522.9915835682951" r="8" fill="#86b8d5"/><text x="193.08860759186558" y="559.9915835682951" font-size="17" font-weight="400" text-anchor="middle" fill="#b9c3cf"><tspan x="193.08860759186558" dy="0">Buchungsmonate</tspan></text></g>
+<g data-note-id="DOC-PRODUCT"><title>ReportDesk verstehen</title><circle cx="287.88563056187706" cy="369.88913461318697" r="8" fill="#86b8d5"/><text x="287.88563056187706" y="406.88913461318697" font-size="17" font-weight="400" text-anchor="middle" fill="#b9c3cf"><tspan x="287.88563056187706" dy="0">ReportDesk verstehen</tspan></text></g>
+<g data-note-id="DOC-REPORTS"><title>Berichtsdaten</title><circle cx="431.58820566949595" cy="261.3699872360196" r="8" fill="#86b8d5"/><text x="431.58820566949595" y="298.3699872360196" font-size="17" font-weight="400" text-anchor="middle" fill="#b9c3cf"><tspan x="431.58820566949595" dy="0">Berichtsdaten</tspan></text></g>
+<g data-note-id="DOC-REVENUE"><title>Gebuchte Umsätze</title><circle cx="604.7885038629821" cy="212.09025361543308" r="8" fill="#86b8d5"/><text x="604.7885038629821" y="249.09025361543308" font-size="17" font-weight="400" text-anchor="middle" fill="#b9c3cf"><tspan x="604.7885038629821" dy="0">Gebuchte Umsätze</tspan></text></g>
+<g data-note-id="DOC-ROLES"><title>Rollenmodell</title><circle cx="784.094865135321" cy="228.7054348453188" r="8" fill="#86b8d5"/><text x="784.094865135321" y="265.7054348453188" font-size="17" font-weight="400" text-anchor="middle" fill="#b9c3cf"><tspan x="784.094865135321" dy="0">Rollenmodell</tspan></text></g>
+<g data-note-id="DOC-WORKSPACES"><title>Arbeitsbereiche</title><circle cx="945.2909718258355" cy="308.97155863268256" r="8" fill="#86b8d5"/><text x="945.2909718258355" y="345.97155863268256" font-size="17" font-weight="400" text-anchor="middle" fill="#b9c3cf"><tspan x="945.2909718258355" dy="0">Arbeitsbereiche</tspan></text></g>
+<g data-note-id="HUB-CODE"><title>Quellcode</title><circle cx="1066.606396507511" cy="442.0482401900955" r="8" fill="#b69ad4"/><text x="1066.606396507511" y="479.0482401900955" font-size="17" font-weight="400" text-anchor="middle" fill="#b9c3cf"><tspan x="1066.606396507511" dy="0">Quellcode</tspan></text></g>
+<g data-note-id="HUB-DOCS"><title>Produktwissen</title><circle cx="1131.656818845112" cy="609.9627362698807" r="8" fill="#86b8d5"/><text x="1131.656818845112" y="646.9627362698807" font-size="17" font-weight="400" text-anchor="middle" fill="#b9c3cf"><tspan x="1131.656818845112" dy="0">Produktwissen</tspan></text></g>
+<g data-note-id="HUB-OPTIMIZER"><title>KI Optimizer</title><circle cx="1420" cy="190" r="12" fill="#75c7cf"/><text x="1420" y="231" font-size="22" font-weight="600" text-anchor="middle" fill="#f0f3f5"><tspan x="1420" dy="0">KI Optimizer</tspan></text></g>
+<g data-note-id="CFG-ANSWER"><title>Antwortregeln</title><circle cx="2000" cy="110" r="8" fill="#75c7cf"/><text x="2000" y="147" font-size="17" font-weight="400" text-anchor="middle" fill="#b9c3cf"><tspan x="2000" dy="0">Antwortregeln</tspan></text></g>
+<g data-note-id="HUB-SUPPORT"><title>Support</title><circle cx="1320" cy="700" r="16" fill="#e0b178"/><text x="1320" y="745" font-size="22" font-weight="600" text-anchor="middle" fill="#f0f3f5"><tspan x="1320" dy="0">Support</tspan></text></g>
+<g data-note-id="HUB-ARTICLES"><title>Lösungswissen</title><circle cx="1720" cy="285" r="12" fill="#e0b178"/><text x="1720" y="326" font-size="22" font-weight="600" text-anchor="middle" fill="#f0f3f5"><tspan x="1720" dy="0">Lösungswissen</tspan></text></g>
+<g data-note-id="HUB-TICKETS"><title>Supportfälle</title><circle cx="1720" cy="1150" r="12" fill="#e0b178"/><text x="1720" y="1191" font-size="22" font-weight="600" text-anchor="middle" fill="#f0f3f5"><tspan x="1720" dy="0">Supportfälle</tspan></text></g>
+<g data-note-id="HUB-LEARNING"><title>Wissenspflege</title><circle cx="1720" cy="1600" r="12" fill="#e0b178"/><text x="1720" y="1641" font-size="22" font-weight="600" text-anchor="middle" fill="#f0f3f5"><tspan x="1720" dy="0">Wissenspflege</tspan></text></g>
+<g data-note-id="KB-101"><title>Exportrechte</title><circle cx="2100" cy="190" r="8" fill="#84c8b3"/><text x="2100" y="227" font-size="17" font-weight="400" text-anchor="middle" fill="#b9c3cf"><tspan x="2100" dy="0">Exportrechte</tspan></text></g>
+<g data-note-id="KB-102"><title>CSV in Excel</title><circle cx="2100" cy="285" r="8" fill="#84c8b3"/><text x="2100" y="322" font-size="17" font-weight="400" text-anchor="middle" fill="#b9c3cf"><tspan x="2100" dy="0">CSV in Excel</tspan></text></g>
+<g data-note-id="KB-103"><title>Währungsfilter</title><circle cx="2100" cy="380" r="8" fill="#84c8b3"/><text x="2100" y="417" font-size="17" font-weight="400" text-anchor="middle" fill="#b9c3cf"><tspan x="2100" dy="0">Währungsfilter</tspan></text></g>
+<g data-note-id="HUB-CUSTOMER"><title>Kundenhilfe</title><circle cx="2150" cy="660" r="12" fill="#84c8b3"/><text x="2150" y="701" font-size="22" font-weight="600" text-anchor="middle" fill="#f0f3f5"><tspan x="2150" dy="0">Kundenhilfe</tspan></text></g>
+<g data-note-id="RD-KB-201"><title>Umsatzbericht erstellen</title><circle cx="2700" cy="200" r="8" fill="#84c8b3"/><text x="2700" y="237" font-size="17" font-weight="400" text-anchor="middle" fill="#b9c3cf"><tspan x="2700" dy="0">Umsatzbericht erstellen</tspan></text></g>
+<g data-note-id="RD-KB-202"><title>Fehlende Rechnung im Umsatz</title><circle cx="2700" cy="310" r="8" fill="#84c8b3"/><text x="2700" y="347" font-size="17" font-weight="400" text-anchor="middle" fill="#b9c3cf"><tspan x="2700" dy="0">Fehlende Rechnung im</tspan><tspan x="2700" dy="22">Umsatz</tspan></text></g>
+<g data-note-id="RD-KB-203"><title>Rollen für den CSV-Export</title><circle cx="2700" cy="420" r="8" fill="#84c8b3"/><text x="2700" y="457" font-size="17" font-weight="400" text-anchor="middle" fill="#b9c3cf"><tspan x="2700" dy="0">Rollen für den</tspan><tspan x="2700" dy="22">CSV-Export</tspan></text></g>
+<g data-note-id="RD-KB-204"><title>CSV in Excel öffnen</title><circle cx="2700" cy="530" r="8" fill="#84c8b3"/><text x="2700" y="567" font-size="17" font-weight="400" text-anchor="middle" fill="#b9c3cf"><tspan x="2700" dy="0">CSV in Excel öffnen</tspan></text></g>
+<g data-note-id="RD-KB-205"><title>EUR und USD auswerten</title><circle cx="2700" cy="640" r="8" fill="#84c8b3"/><text x="2700" y="677" font-size="17" font-weight="400" text-anchor="middle" fill="#b9c3cf"><tspan x="2700" dy="0">EUR und USD auswerten</tspan></text></g>
+<g data-note-id="RD-KB-206"><title>Bericht ohne Umsatz</title><circle cx="2700" cy="750" r="8" fill="#84c8b3"/><text x="2700" y="787" font-size="17" font-weight="400" text-anchor="middle" fill="#b9c3cf"><tspan x="2700" dy="0">Bericht ohne Umsatz</tspan></text></g>
+<g data-note-id="RD-KB-207"><title>Arbeitsbereiche und Rechnungen</title><circle cx="2700" cy="860" r="8" fill="#84c8b3"/><text x="2700" y="897" font-size="17" font-weight="400" text-anchor="middle" fill="#b9c3cf"><tspan x="2700" dy="0">Arbeitsbereiche und</tspan><tspan x="2700" dy="22">Rechnungen</tspan></text></g>
+<g data-note-id="RD-KB-208"><title>Gespeicherte Berichte</title><circle cx="2700" cy="970" r="8" fill="#84c8b3"/><text x="2700" y="1007" font-size="17" font-weight="400" text-anchor="middle" fill="#b9c3cf"><tspan x="2700" dy="0">Gespeicherte Berichte</tspan></text></g>
+<g data-note-id="TKT-1001"><title>Fall 1001 – Export gesperrt</title><circle cx="2100" cy="945" r="8" fill="#d59cb2"/><text x="2100" y="982" font-size="17" font-weight="400" text-anchor="middle" fill="#b9c3cf"><tspan x="2100" dy="0">Fall 1001 – Export</tspan><tspan x="2100" dy="22">gesperrt</tspan></text></g>
+<g data-note-id="TKT-1002"><title>Fall 1002 – CSV in Excel</title><circle cx="2100" cy="1027" r="8" fill="#d59cb2"/><text x="2100" y="1064" font-size="17" font-weight="400" text-anchor="middle" fill="#b9c3cf"><tspan x="2100" dy="0">Fall 1002 – CSV in</tspan><tspan x="2100" dy="22">Excel</tspan></text></g>
+<g data-note-id="TKT-1003"><title>Fall 1003 – Währungsmix</title><circle cx="2100" cy="1109" r="8" fill="#d59cb2"/><text x="2100" y="1146" font-size="17" font-weight="400" text-anchor="middle" fill="#b9c3cf"><tspan x="2100" dy="0">Fall 1003 – Währungsmix</tspan></text></g>
+<g data-note-id="TKT-1004"><title>Fall 1004 – Rechnung fehlt</title><circle cx="2100" cy="1191" r="8" fill="#d59cb2"/><text x="2100" y="1228" font-size="17" font-weight="400" text-anchor="middle" fill="#b9c3cf"><tspan x="2100" dy="0">Fall 1004 – Rechnung</tspan><tspan x="2100" dy="22">fehlt</tspan></text></g>
+<g data-note-id="TKT-1005"><title>Fall 1005 – Umsatz fehlt</title><circle cx="2100" cy="1273" r="8" fill="#d59cb2"/><text x="2100" y="1310" font-size="17" font-weight="400" text-anchor="middle" fill="#b9c3cf"><tspan x="2100" dy="0">Fall 1005 – Umsatz</tspan><tspan x="2100" dy="22">fehlt</tspan></text></g>
+<g data-note-id="TKT-1006"><title>Fall 1006 – Sonderregel</title><circle cx="2100" cy="1355" r="8" fill="#d59cb2"/><text x="2100" y="1392" font-size="17" font-weight="400" text-anchor="middle" fill="#b9c3cf"><tspan x="2100" dy="0">Fall 1006 – Sonderregel</tspan></text></g>
+<g data-note-id="FLOW-SUPPORT"><title>Vom Ticket zum Wissen</title><circle cx="2100" cy="1600" r="8" fill="#e0b178"/><text x="2100" y="1637" font-size="17" font-weight="400" text-anchor="middle" fill="#b9c3cf"><tspan x="2100" dy="0">Vom Ticket zum Wissen</tspan></text></g>
+<g font-size="17" fill="#91a0b0"><text x="100" y="1790">● Produktgrundlagen</text><text x="390" y="1790" fill="#b69ad4">● Produktcode</text><text x="650" y="1790" fill="#e0b178">● Support und Wissenspflege</text><text x="1040" y="1790" fill="#84c8b3">● Freigegebenes Lösungswissen</text><text x="1480" y="1790" fill="#d59cb2">● Fiktive Supportfälle</text><text x="1840" y="1790" fill="#75c7cf">● KI Optimizer</text></g>
+<text x="100" y="1850" font-size="16" fill="#768597">Gemeinsame Übersichtsstruktur für Punktkarte und Graph. Kundenhilfe gelangt erst nach fachlicher Freigabe in das Portal.</text>
+</g></svg>
