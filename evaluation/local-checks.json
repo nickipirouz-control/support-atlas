@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-01",
+  "scope": "Local automated Atlas and ReportDesk portal checks; model responses mocked in tests",
+  "node": "24.18.0",
+  "command": "node --test --test-isolation=none tests/atlas.test.mjs tests/portal.test.mjs",
+  "tests_passed": 32,
+  "tests_failed": 0,
+  "obsidian_notes": 43,
+  "canvas_document_cards": 43,
+  "fixed_point_map_nodes": 43,
+  "native_graph_nodes": 43,
+  "native_graph_edges": 42,
+  "native_graph_components": 1,
+  "broken_links": 0,
+  "automated_test_runner_uses_live_services": false,
+  "manual_integration_check": "evaluation/manual-integration-check.json",
+  "optimizer_llm_cases_run": 0,
+  "token_savings_measured": false,
+  "portal_browser_check": "evaluation/reportdesk-browser-check.json"
+}

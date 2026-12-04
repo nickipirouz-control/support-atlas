@@ -1,0 +1,1 @@
+ticket_id,run_variant,model_and_version,knowledge_revision,preparation_seconds,drafting_seconds,review_seconds,correctness_0_to_2,evidence_0_to_2,completeness_0_to_2,scope_correct,input_tokens,output_tokens,usage_source,cache_state,customer_word_count,relevant_sources_loaded,unnecessary_content,reviewer,notes

@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "method": "manual",
+  "scope": "Dateibasierte Einbindung der Support-Atlas-Demo mit Claude Cowork und SharePoint",
+  "result": "Die Cowork- und SharePoint-Anbindung wurde erfolgreich manuell getestet.",
+  "confirmation": "Projektverantwortlicher",
+  "confirmed_on": "2026-12-01",
+  "measurement": "Funktionaler Integrationstest; kein quantitativer Token- oder Qualitätsbenchmark",
+  "credentials_or_tenant_details_included": false
+}

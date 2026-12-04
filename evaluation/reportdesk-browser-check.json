@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-01",
+  "environment": "Local ReportDesk demo in connected Chrome",
+  "data": "Fictional only",
+  "passed": [
+    "Dashboard and invoice totals for November EUR",
+    "Save report and find it in saved reports",
+    "CSV question returns an article answer with a customer-safe source",
+    "Unknown question creates a knowledge gap",
+    "Knowledge manager sees gap and can prepare an internal Cowork package",
+    "JSON import creates draft while help centre remains at eight approved articles",
+    "Review transition and approval with explicit synthetic test note",
+    "Approved test article appears as ninth help-centre article",
+    "Reset restores eight articles and creates local backup",
+    "Viewer profile disables report save and export",
+    "Customer article renders all sections",
+    "INV-1042 detail matches November draft at EUR 4800",
+    "Mobile layout at 390 CSS pixels has no horizontal page overflow",
+    "Temporary viewport override removed"
+  ],
+  "csv_export_api": "Passed in automated service and HTTP checks; browser download event could not be verified because the browser control timed out",
+  "ollama_live_attempts": [
+    {"model":"qwen3.8:27b","thinking":"default","timeout_seconds":45,"result":"Timed out; transparent article fallback shown"},
+    {"model":"qwen3.8:27b","thinking":false,"timeout_seconds":90,"result":"Timed out; transparent article fallback returned"}
+  ],
+  "real_model_answer_success": false,
+  "embedding_index_live_test": "Not available; keyword fallback active",
+  "new_portal_to_cowork_to_sharepoint_round_trip": "Not executed; local package and draft import paths tested separately",
+  "existing_manual_cowork_sharepoint_integration": "See manual-integration-check.json",
+  "external_publication": "None"
+}
