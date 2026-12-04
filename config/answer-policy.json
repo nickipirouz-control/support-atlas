@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "product": "ReportDesk",
+  "scope": {
+    "companyEnvironmentFirst": true,
+    "allowExplicitGeneralQuestions": true
+  },
+  "response": {
+    "targetWords": 100,
+    "maxInitialSteps": 3,
+    "maxClarifyingQuestions": 2
+  },
+  "retrieval": {
+    "maxArticles": 2,
+    "maxCodeFiles": 2,
+    "maxSourceCharacters": 12000
+  }
+}
